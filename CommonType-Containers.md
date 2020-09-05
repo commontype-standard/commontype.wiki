@@ -86,7 +86,7 @@ Several coding formats exist. An SFNT font can contain one or more layout substr
 
 - **“AAT”** or “Apple Advanced Typography” or “AAT layout”: suitable for static monochrome outline and color substreams, tables: `morx`, `kerx`, `trak` and others
 
-- **“Graphite”** or “SIL Graphite”: alternative layout substream coding format developed by SIL, specialized for linguistic applications
+- **“Graphite”** or “SIL Graphite”: alternative layout substream coding format developed by SIL, designed to support complex writing systems where the needed shaping behaviors either aren't implemented or aren't possible using OpenType layout
 
 ### Rendering substream
 
